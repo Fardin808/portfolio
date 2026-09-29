@@ -17,14 +17,18 @@ export default function Home() {
             <a href="#about" className="hover:text-blue-600 transition">
               About
             </a>
-            <a href="#research" className="hover:text-blue-600 transition">
-              Research
-            </a>
+
             <a href="#projects" className="hover:text-blue-600 transition">
               Projects
             </a>
             <a href="#skills" className="hover:text-blue-600 transition">
               Skills
+            </a>
+            <a href="#education" className="hover:text-blue-600 transition">
+              Education
+            </a>
+            <a href="#research" className="hover:text-blue-600 transition">
+              Research
             </a>
             <a href="#contact" className="hover:text-blue-600 transition">
               Contact
@@ -36,7 +40,7 @@ export default function Home() {
       {/* Hero */}
       <section
         id="home"
-        className="min-h-screen flex items-center pt-24 px-6"
+        className="min-h-screen flex items-center pt-16 px-6"
       >
         <div className="max-w-6xl w-full mx-auto grid md:grid-cols-[1.15fr_0.85fr] gap-10 lg:gap-16 items-center">
 
@@ -51,16 +55,19 @@ export default function Home() {
             </h2>
 
             <h3 className="text-xl md:text-2xl text-gray-600 font-medium mb-6">
-              AI/ML Research Enthusiast
+              CSE Graduate
               <span className="text-blue-600"> • </span>
-              Full-Stack Developer
+              Full-Stack Web Development
+              <span className="text-blue-600"> • </span>
+              AI/ML Research Enthusiast
             </h3>
 
             <p className="text-gray-600 text-lg leading-relaxed max-w-xl mb-8">
-              Computer Science and Engineering student at BRAC University
-              with interests in AI/ML research and Full-Stack Web Development.
-              I enjoy building intelligent systems, developing modern web
-              applications, and exploring interpretable machine learning.
+              Computer Science and Engineering graduate from BRAC University focused on
+              full-stack web development with the MERN stack, Next.js, and Tailwind CSS.
+              I build complete web applications, from RESTful APIs and databases to
+              responsive user interfaces, and I'm looking for a junior or entry-level
+              web developer role.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -72,10 +79,10 @@ export default function Home() {
               </a>
 
               <a
-                href="#research"
+                href="#contact"
                 className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-100 transition"
               >
-                View Research
+                Contact Me
               </a>
               <a
                 href="/cv/Hasnat_Fardin_CV.pdf"
@@ -124,20 +131,20 @@ export default function Home() {
               <div className="absolute -inset-4 rounded-full bg-blue-50"></div>
 
               {/* Image */}
-              <div className="relative w-72 h-72 lg:w-[340px] lg:h-[340px] rounded-full overflow-hidden border-4 border-white shadow-xl">
+              <div className="relative w-64 h-64 lg:w-[300px] lg:h-[300px] rounded-full overflow-hidden border-4 border-white shadow-xl">
                 <Image
                   src="/images/profile.jpg"
                   alt="S. M. Hasnat Fardin"
                   fill
                   priority
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
 
               {/* Floating label */}
               <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-white border border-gray-200 shadow-md rounded-full px-5 py-2 whitespace-nowrap">
                 <p className="text-sm font-medium text-gray-700">
-                  CSE @ BRAC University
+
                 </p>
               </div>
 
@@ -162,7 +169,7 @@ export default function Home() {
         </div>
 
         <div className="grid md:grid-cols-3 gap-12">
-          
+
           {/* About Text */}
           <div className="md:col-span-2">
             <p className="text-gray-600 text-lg leading-8">
@@ -222,7 +229,7 @@ export default function Home() {
 
         </div>
       </div>
-    </section> 
+    </section>
 
     {/* Research / Thesis Section */}
     <section id="research" className="py-24 px-6 bg-white">
@@ -326,6 +333,74 @@ export default function Home() {
 
         <div className="grid md:grid-cols-2 gap-8">
 
+
+          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
+            <p className="text-sm text-blue-600 font-medium mb-2">
+              Full-Stack Development
+            </p>
+
+            <h3 className="text-2xl font-bold text-gray-900 mb-4">
+              Law Firm Management System
+            </h3>
+
+            <p className="text-gray-600 leading-7 mb-5">
+              Designed and built a full-stack law firm management system with secure
+              authentication, a responsive admin dashboard, and modules for clients,
+              cases, appointments, employees, attendance, and leave management,
+              deployed on Vercel.
+            </p>
+
+            <div className="flex flex-wrap gap-2">
+              {[
+                "Next.js",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "Tailwind",
+                "Vercel",
+              ].map((tech) => (
+                <span
+                  key={tech}
+                  className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </div>
+
+
+
+          {/* Smart Service Mart */}
+          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
+            <p className="text-sm text-blue-600 font-medium mb-2">
+              Full-Stack Development
+            </p>
+
+            <h3 className="text-2xl font-bold text-gray-900 mb-4">
+              Smart Service Mart
+            </h3>
+
+            <p className="text-gray-600 leading-7 mb-5">
+              Built assigned frontend and backend modules for a service
+              marketplace featuring booking management, email notifications,
+              complaint handling, and smart service-provider recommendations.
+            </p>
+
+            <div className="flex flex-wrap gap-2">
+              {["Next.js", "JavaScript", "Prisma", "NoSQL", "Tailwind"].map(
+                (tech) => (
+                  <span
+                    key={tech}
+                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
+                  >
+                    {tech}
+                  </span>
+                )
+              )}
+            </div>
+          </div>
+
           {/* AI Music Generation */}
           <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
             <p className="text-sm text-blue-600 font-medium mb-2">
@@ -387,35 +462,8 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Smart Service Mart */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              Full-Stack Development
-            </p>
 
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Smart Service Mart
-            </h3>
 
-            <p className="text-gray-600 leading-7 mb-5">
-              Built assigned frontend and backend modules for a service
-              marketplace featuring booking management, email notifications,
-              complaint handling, and smart service-provider recommendations.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["Next.js", "JavaScript", "Prisma", "NoSQL", "Tailwind"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
 
           {/* Robotic Arm */}
           <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
@@ -750,7 +798,7 @@ export default function Home() {
 
         </div>
       </div>
-    </section> 
+    </section>
 
 
     {/* Education */}
@@ -780,12 +828,9 @@ export default function Home() {
                 </p>
                 <p className="text-sm text-gray-500 mt-2">
                   CGPA: 3.82
-                </p>                
+                </p>
               </div>
 
-              <p className="text-sm text-gray-500">
-                2022 – Present
-              </p>
             </div>
           </div>
 
@@ -845,9 +890,9 @@ export default function Home() {
         </h2>
 
         <p className="text-gray-600 text-lg leading-8 max-w-2xl mx-auto mb-10">
-          I&apos;m interested in opportunities related to full-stack development,
-          artificial intelligence, machine learning, and research. Feel free to
-          reach out if you&apos;d like to collaborate, discuss a project, or connect.
+        I'm currently looking for junior or entry-level web developer
+        opportunities. If you're hiring or would like to talk about a project,
+        I'd love to hear from you.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 mb-10">
@@ -918,7 +963,7 @@ export default function Home() {
           </a>
         </div>
       </div>
-    </footer>    
+    </footer>
 
     </main>
   );
