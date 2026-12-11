@@ -194,7 +194,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://www.linkedin.com/in/s-m-hasnat-fardin-674665286/"
+                href="https://www.linkedin.com/in/hasnatfardin/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-blue-600 transition"
@@ -944,7 +944,7 @@ export default function Home() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/s-m-hasnat-fardin-674665286/"
+            href="https://www.linkedin.com/in/hasnatfardin/"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-100 transition"
@@ -987,7 +987,7 @@ export default function Home() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/s-m-hasnat-fardin-674665286/"
+            href="https://www.linkedin.com/in/hasnatfardin/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-blue-600 transition"
