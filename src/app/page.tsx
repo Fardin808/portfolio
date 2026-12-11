@@ -229,14 +229,6 @@ export default function Home() {
                 />
               </div>
 
-              {/* Floating label */}
-              <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-white border border-gray-200 shadow-md rounded-full px-5 py-2 whitespace-nowrap">
-                <p className="text-sm font-medium text-gray-700 flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-green-500"></span>
-                  Currently @ Progeny Tech
-                </p>
-              </div>
-
             </div>
           </div>
 
