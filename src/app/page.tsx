@@ -1,5 +1,89 @@
 import Image from "next/image";
 
+// TODO: fill in code (GitHub) and demo (live) URLs; buttons appear only when set.
+const webProjects = [
+  {
+    title: "Project Pulse",
+    category: "Full-Stack Development",
+    points: [
+      "Built a project management application with role-based access for Admins and Staff, covering project creation, task assignment, progress tracking and team collaboration.",
+      "Implemented task dependencies that unlock automatically once prerequisites are complete and scheduled release dates arrive.",
+      "Designed an automated risk detection system covering five categories: overdue tasks, lack of progress, dependency risks, effort estimation anomalies and team workload bottlenecks.",
+      "Built Admin and Staff dashboards, task change requests and notifications, backed by RESTful APIs in Express.js and Node.js with MongoDB storage.",
+    ],
+    tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS", "Vercel"],
+    code: "",
+    demo: "",
+  },
+  {
+    title: "Law Firm Management System",
+    category: "Full-Stack Development",
+    points: [
+      "Designed and built a full-stack law firm management system with secure authentication and a responsive admin dashboard.",
+      "Built modules for clients, cases, appointments, employees, attendance and leave management, deployed on Vercel.",
+    ],
+    tech: ["Next.js", "TypeScript", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS", "Vercel"],
+    code: "https://github.com/Fardin808/law_firm",
+    demo: "",
+  },
+  {
+    title: "Clinic Management System",
+    category: "Full-Stack Development · Team Project",
+    points: [
+      "Developed a full-stack PHP and MySQL clinic management system for appointment scheduling, patient records, doctor management and billing.",
+      "Designed the relational MySQL database linking patients, doctors, appointments, rooms and payments, and implemented CRUD operations.",
+      "Integrated appointment scheduling, room allocation, emergency services and payment management.",
+    ],
+    tech: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+    code: "",
+    demo: "",
+  },
+  {
+    title: "Smart Service Mart",
+    category: "Full-Stack Development",
+    points: [
+      "Built assigned frontend and backend modules for a service marketplace featuring booking management, email notifications, complaint handling and smart service-provider recommendations.",
+    ],
+    tech: ["Next.js", "JavaScript", "Prisma", "MongoDB", "Tailwind CSS"],
+    code: "",
+    demo: "",
+  },
+  {
+    title: "Farmer Connect",
+    category: "Full-Stack Development",
+    points: [
+      "Developed the frontend and backend of the wholesaler operations module in a MERN-based agricultural marketplace, including produce discovery, purchasing, transport coordination and order tracking.",
+    ],
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+    code: "",
+    demo: "",
+  },
+];
+
+const otherProjects = [
+  {
+    title: "Remotely Controlled Robotic Arm",
+    category: "Embedded Systems / Robotics",
+    description:
+      "ESP32-based glove-side control software for a gesture-controlled robotic arm with wireless communication and multiple sensors.",
+    tech: ["ESP32", "Arduino", "NRF24L01", "Sensors"],
+  },
+  {
+    title: "Dual Authorization-Based Dam Control",
+    category: "IoT / Embedded Systems",
+    description:
+      "Smart dam control prototype using dual Arduino Uno boards, I2C communication, environmental sensors, servo motors and water pumps.",
+    tech: ["Arduino", "I2C", "Embedded C/C++", "Sensors"],
+  },
+  {
+    title: "The Amazing Psychopath",
+    category: "Computer Graphics",
+    description:
+      "Contributed animated text effects, dynamic sky effects and a blood-trail rendering system to a team-built 3D OpenGL game.",
+    tech: ["Python", "OpenGL", "PyOpenGL", "GLUT"],
+  },
+];
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-gray-900">
@@ -17,18 +101,20 @@ export default function Home() {
             <a href="#about" className="hover:text-blue-600 transition">
               About
             </a>
-
+            <a href="#experience" className="hover:text-blue-600 transition">
+              Experience
+            </a>
             <a href="#projects" className="hover:text-blue-600 transition">
               Projects
+            </a>
+            <a href="#research" className="hover:text-blue-600 transition">
+              Research
             </a>
             <a href="#skills" className="hover:text-blue-600 transition">
               Skills
             </a>
             <a href="#education" className="hover:text-blue-600 transition">
               Education
-            </a>
-            <a href="#research" className="hover:text-blue-600 transition">
-              Research
             </a>
             <a href="#contact" className="hover:text-blue-600 transition">
               Contact
@@ -55,19 +141,16 @@ export default function Home() {
             </h2>
 
             <h3 className="text-xl md:text-2xl text-gray-600 font-medium mb-6">
-              CSE Graduate
-              <span className="text-blue-600"> • </span>
-              Full-Stack Web Development
-              <span className="text-blue-600"> • </span>
-              AI/ML Research Enthusiast
+              Software Developer
+              <span className="text-blue-600"> · </span>
+              MERN &amp; Next.js
             </h3>
 
             <p className="text-gray-600 text-lg leading-relaxed max-w-xl mb-8">
-              Computer Science and Engineering graduate from BRAC University focused on
-              full-stack web development with the MERN stack, Next.js, and Tailwind CSS.
-              I build complete web applications, from RESTful APIs and databases to
-              responsive user interfaces, and I'm looking for a junior or entry-level
-              web developer role.
+              Software Support Engineer Intern at Progeny Tech and CSE graduate
+              from BRAC University. I build full-stack web applications, from
+              REST APIs and databases to responsive interfaces, and I have a
+              research background in deep learning.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -143,8 +226,9 @@ export default function Home() {
 
               {/* Floating label */}
               <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-white border border-gray-200 shadow-md rounded-full px-5 py-2 whitespace-nowrap">
-                <p className="text-sm font-medium text-gray-700">
-
+                <p className="text-sm font-medium text-gray-700 flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-green-500"></span>
+                  Currently @ Progeny Tech
                 </p>
               </div>
 
@@ -173,26 +257,27 @@ export default function Home() {
           {/* About Text */}
           <div className="md:col-span-2">
             <p className="text-gray-600 text-lg leading-8">
-              I&apos;m passionate about both{" "}
-              <span className="font-semibold text-gray-900">
-                full-stack development
-              </span>{" "}
-              and{" "}
-              <span className="font-semibold text-gray-900">
-                machine learning
-              </span>
-              . I&apos;ve built web applications using the MERN stack and
-              Next.js, alongside research-driven AI projects, including an
-              interpretable EEG-based emotion recognition system for my
-              undergraduate thesis.
+              I&apos;m a software developer from Dhaka. I graduated in Computer Science and Engineering from BRAC
+              University in 2026 with a CGPA of 3.82 and a merit-based
+              scholarship.
             </p>
 
             <p className="text-gray-600 text-lg leading-8 mt-5">
-              I enjoy exploring diverse areas, from AI music generation to
-              embedded systems and IoT, while learning new technologies and
-              applying them to real-world problems. My goal is to continue
-              growing as a developer and ML practitioner while working on
-              projects that bring both sides of my skill set together.
+              I build full-stack web applications with PHP and MySQL, the MERN
+              stack and Next.js. Recent work includes Project Pulse, a project
+              management platform with role-based access and automated risk
+              detection. As a Software Support Engineer Intern at Progeny Tech, I
+              also work on live production systems, fixing bugs and
+              investigating data issues.
+            </p>
+
+            <p className="text-gray-600 text-lg leading-8 mt-5">
+              Alongside development, I&apos;m interested in interpretable and
+              brain-inspired AI. My undergraduate thesis combined spiking neural
+              networks with Kolmogorov-Arnold Networks to recognise emotions from
+              EEG signals while showing which brain channels drive each
+              prediction. I&apos;ve also built generative models for music using
+              LSTMs, VAEs, Transformers and RLHF.
             </p>
           </div>
 
@@ -215,7 +300,7 @@ export default function Home() {
             <div className="mb-6">
               <p className="text-sm text-gray-500">Primary Interests</p>
               <p className="font-semibold text-gray-900">
-                AI/ML Research & Full-Stack Development
+                Full-Stack Development (research interest: Interpretable AI)
               </p>
             </div>
 
@@ -231,7 +316,147 @@ export default function Home() {
       </div>
     </section>
 
-    {/* Research / Thesis Section */}
+    {/* Experience */}
+    <section id="experience" className="py-24 px-6 bg-white">
+      <div className="max-w-5xl mx-auto">
+        <div className="mb-12">
+          <p className="text-blue-600 font-medium mb-2">Where I Work</p>
+
+          <h2 className="text-4xl font-bold text-gray-900">Experience</h2>
+
+          <div className="w-16 h-1 bg-blue-600 mt-4 rounded-full"></div>
+        </div>
+
+        <div className="border border-gray-200 rounded-2xl p-8 shadow-sm">
+          <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-5">
+            <div>
+              <h3 className="text-2xl font-bold text-gray-900">
+                Software Support Engineer Intern
+              </h3>
+              <p className="text-gray-600 mt-1">Progeny Tech</p>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <p className="text-sm text-gray-500">November 2026 – Present</p>
+              <span className="px-3 py-1 text-xs font-medium bg-green-50 text-green-700 border border-green-200 rounded-full">
+                Current
+              </span>
+            </div>
+          </div>
+
+          <ul className="list-disc pl-5 space-y-2 text-gray-600 text-lg leading-8">
+            <li>Investigate and fix bugs reported in client-facing software.</li>
+            <li>Provide technical support to clients and troubleshoot problems.</li>
+            <li>Write database queries to retrieve, verify and correct client data.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    {/* Projects */}
+    <section id="projects" className="py-24 px-6 bg-gray-50">
+      <div className="max-w-6xl mx-auto">
+        <div className="mb-12">
+          <p className="text-blue-600 font-medium mb-2">
+            Selected Work
+          </p>
+
+          <h2 className="text-4xl font-bold text-gray-900">
+            Projects
+          </h2>
+
+          <div className="w-16 h-1 bg-blue-600 mt-4 rounded-full"></div>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-8">
+          {webProjects.map((project) => (
+            <div
+              key={project.title}
+              className="flex flex-col bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition"
+            >
+              <p className="text-sm text-blue-600 font-medium mb-2">
+                {project.category}
+              </p>
+
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                {project.title}
+              </h3>
+
+              <ul className="list-disc pl-5 space-y-2 text-gray-600 leading-7 mb-5">
+                {project.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+
+              <div className="flex flex-wrap gap-2 mb-5">
+                {project.tech.map((tech) => (
+                  <span
+                    key={tech}
+                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              {(project.code || project.demo) && (
+                <div className="flex gap-3 mt-auto">
+                  {project.code && (
+                    <a
+                      href={project.code}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-4 py-2 text-sm border border-gray-300 rounded-lg hover:bg-gray-100 transition"
+                    >
+                      Code
+                    </a>
+                  )}
+                  {project.demo && (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-4 py-2 text-sm bg-gray-900 text-white rounded-lg hover:bg-gray-700 transition"
+                    >
+                      Live Demo
+                    </a>
+                  )}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+
+        {/* Other Projects */}
+        <h3 className="text-2xl font-bold text-gray-900 mt-16 mb-6">
+          Other Projects
+        </h3>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {otherProjects.map((project) => (
+            <div
+              key={project.title}
+              className="bg-white border border-gray-200 rounded-xl p-5"
+            >
+              <p className="text-xs text-blue-600 font-medium mb-1">
+                {project.category}
+              </p>
+              <h4 className="text-lg font-semibold text-gray-900 mb-2">
+                {project.title}
+              </h4>
+              <p className="text-sm text-gray-600 leading-6 mb-3">
+                {project.description}
+              </p>
+              <p className="text-xs text-gray-500">
+                {project.tech.join(" · ")}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {/* Research Section */}
     <section id="research" className="py-24 px-6 bg-white">
       <div className="max-w-5xl mx-auto">
         <div className="mb-12">
@@ -240,13 +465,13 @@ export default function Home() {
           </p>
 
           <h2 className="text-4xl font-bold text-gray-900">
-            Undergraduate Thesis
+            Research & AI Work
           </h2>
 
           <div className="w-16 h-1 bg-blue-600 mt-4 rounded-full"></div>
         </div>
 
-        <div className="border border-gray-200 rounded-2xl p-8 shadow-sm">
+        <div className="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
           <p className="text-sm font-medium text-blue-600 mb-3">
             Undergraduate Thesis · Team Project
           </p>
@@ -265,6 +490,8 @@ export default function Home() {
             while providing channel-wise contribution analysis for
             improved interpretability.
           </p>
+
+          {/* TODO: add one line on your own contribution to the thesis */}
 
           <div className="flex flex-wrap gap-2 mb-8">
             {[
@@ -286,281 +513,76 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-gray-50 rounded-xl p-5">
-              <p className="text-sm text-gray-500 mb-2">
-                Dataset
-              </p>
-              <p className="font-semibold text-gray-900">
-                DER-VREEG
-              </p>
-            </div>
-
-            <div className="bg-gray-50 rounded-xl p-5">
-              <p className="text-sm text-gray-500 mb-2">
-                Emotion Classes
-              </p>
-              <p className="font-semibold text-gray-900">
-                Happy · Calm · Scared · Bored
-              </p>
-            </div>
-
-            <div className="bg-gray-50 rounded-xl p-5">
-              <p className="text-sm text-gray-500 mb-2">
-                Focus
-              </p>
-              <p className="font-semibold text-gray-900">
-                Interpretable EEG Emotion Recognition
-              </p>
-            </div>
+            {[
+              ["Dataset", "DER-VREEG"],
+              ["Emotion Classes", "Happy · Calm · Scared · Bored"],
+              ["Focus", "Interpretable EEG Emotion Recognition"],
+            ].map(([label, value]) => (
+              <div key={label} className="bg-gray-50 rounded-xl p-5">
+                <p className="text-sm text-gray-500 mb-2">{label}</p>
+                <p className="font-semibold text-gray-900">{value}</p>
+              </div>
+            ))}
           </div>
         </div>
-      </div>
-    </section>
-    {/* Featured Projects */}
-    <section id="projects" className="py-24 px-6 bg-gray-50">
-      <div className="max-w-6xl mx-auto">
-        <div className="mb-12">
-          <p className="text-blue-600 font-medium mb-2">
-            Selected Work
+
+        {/* AI Music Generation */}
+        <div className="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm mt-8">
+          <p className="text-sm font-medium text-blue-600 mb-3">
+            Research Project · Generative AI
           </p>
 
-          <h2 className="text-4xl font-bold text-gray-900">
-            Featured Projects
-          </h2>
+          <h3 className="text-2xl font-bold text-gray-900 mb-4">
+            Multi-Genre AI Music Generation
+          </h3>
 
-          <div className="w-16 h-1 bg-blue-600 mt-4 rounded-full"></div>
-        </div>
+          <p className="text-gray-600 text-lg leading-8 mb-6">
+            Built a symbolic music generation framework using LSTM
+            autoencoders, VAEs, Transformer decoders and reinforcement
+            learning from human feedback (RLHF). Human feedback improved the
+            quality of the generated music by 19.3%.
+          </p>
 
-        <div className="grid md:grid-cols-2 gap-8">
-
-
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              Full-Stack Development
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Law Firm Management System
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Designed and built a full-stack law firm management system with secure
-              authentication, a responsive admin dashboard, and modules for clients,
-              cases, appointments, employees, attendance, and leave management,
-              deployed on Vercel.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {[
-                "Next.js",
-                "Node.js",
-                "Express",
-                "MongoDB",
-                "Tailwind",
-                "Vercel",
-              ].map((tech) => (
+          <div className="flex flex-wrap gap-2 mb-8">
+            {["Python", "PyTorch", "LSTM", "VAE", "Transformer", "RLHF"].map(
+              (tech) => (
                 <span
                   key={tech}
                   className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
                 >
                   {tech}
                 </span>
-              ))}
-            </div>
+              )
+            )}
           </div>
 
-
-
-          {/* Smart Service Mart */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              Full-Stack Development
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Smart Service Mart
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Built assigned frontend and backend modules for a service
-              marketplace featuring booking management, email notifications,
-              complaint handling, and smart service-provider recommendations.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["Next.js", "JavaScript", "Prisma", "NoSQL", "Tailwind"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
+          <div className="grid md:grid-cols-3 gap-6 mb-8">
+            {[
+              ["Models", "LSTM · VAE · Transformer"],
+              ["Method", "Reinforcement Learning from Human Feedback"],
+              ["Result", "+19.3% generated music quality"],
+            ].map(([label, value]) => (
+              <div key={label} className="bg-gray-50 rounded-xl p-5">
+                <p className="text-sm text-gray-500 mb-2">{label}</p>
+                <p className="font-semibold text-gray-900">{value}</p>
+              </div>
+            ))}
           </div>
 
-          {/* AI Music Generation */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              AI / Deep Learning
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Multi-Genre AI Music Generation
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Built a symbolic music generation framework using LSTM,
-              VAE, Transformer Decoders, and reinforcement learning
-              from human feedback.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["Python", "PyTorch", "LSTM", "VAE", "Transformer", "RLHF"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
-
-          {/* Farmer Connect */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              Full-Stack Development
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Farmer Connect
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Developed the frontend and backend of the wholesaler
-              operations module in a MERN-based agricultural marketplace,
-              including produce discovery, purchasing, transport coordination,
-              and order tracking.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["React", "Node.js", "Express", "MongoDB", "JWT"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
-
-
-
-
-          {/* Robotic Arm */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              Embedded Systems / Robotics
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Remotely Controlled Robotic Arm
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Developed ESP32-based glove-side control software for a
-              gesture-controlled robotic arm with wireless communication
-              and multiple sensors.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["ESP32", "Arduino", "NRF24L01", "Sensors"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
-
-          {/* Dam Control */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              IoT / Embedded Systems
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              Dual Authorization-Based Dam Control
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Built a smart dam control prototype using dual Arduino Uno
-              boards, I2C communication, environmental sensors, servo motors,
-              and water pumps.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["Arduino", "I2C", "Embedded C/C++", "Sensors"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
-
-          {/* Amazing Psychopath */}
-          <div className="bg-white border border-gray-200 rounded-2xl p-7 shadow-sm hover:shadow-md transition">
-            <p className="text-sm text-blue-600 font-medium mb-2">
-              Computer Graphics
-            </p>
-
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
-              The Amazing Psychopath
-            </h3>
-
-            <p className="text-gray-600 leading-7 mb-5">
-              Contributed animated text effects, dynamic sky effects,
-              and a blood-trail rendering system to a team-built 3D
-              OpenGL game.
-            </p>
-
-            <div className="flex flex-wrap gap-2">
-              {["Python", "OpenGL", "PyOpenGL", "GLUT"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
-          </div>
-
+          <a
+            href="https://github.com/Fardin808/music-generation-unsupervised"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block px-4 py-2 text-sm border border-gray-300 rounded-lg hover:bg-gray-100 transition"
+          >
+            Code
+          </a>
         </div>
       </div>
     </section>
 
     {/* Technical Skills */}
-    <section id="skills" className="py-24 px-6 bg-white">
+    <section id="skills" className="py-24 px-6 bg-gray-50">
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <p className="text-blue-600 font-medium mb-2">
@@ -577,7 +599,7 @@ export default function Home() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
           {/* Programming Languages */}
-          <div className="border border-gray-200 rounded-2xl p-6 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
             <h3 className="text-xl font-semibold text-gray-900 mb-4">
               Programming Languages
             </h3>
@@ -604,7 +626,7 @@ export default function Home() {
           </div>
 
           {/* Frontend */}
-          <div className="border border-gray-200 rounded-2xl p-6 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
             <h3 className="text-xl font-semibold text-gray-900 mb-4">
               Frontend
             </h3>
@@ -628,7 +650,7 @@ export default function Home() {
           </div>
 
           {/* Backend */}
-          <div className="border border-gray-200 rounded-2xl p-6 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
             <h3 className="text-xl font-semibold text-gray-900 mb-4">
               Backend
             </h3>
@@ -640,6 +662,7 @@ export default function Home() {
                 "PHP",
                 "REST APIs",
                 "JWT Authentication",
+                "Role-Based Access Control",
               ].map((skill) => (
                 <span
                   key={skill}
@@ -652,13 +675,13 @@ export default function Home() {
           </div>
 
           {/* Databases */}
-          <div className="border border-gray-200 rounded-2xl p-6 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
             <h3 className="text-xl font-semibold text-gray-900 mb-4">
               Databases
             </h3>
 
             <div className="flex flex-wrap gap-2">
-              {["MongoDB", "MySQL", "Database Design"].map((skill) => (
+              {["MongoDB", "MySQL", "Relational Database Design"].map((skill) => (
                 <span
                   key={skill}
                   className="px-3 py-1.5 text-sm bg-white border border-gray-200 rounded-full text-gray-700"
@@ -670,7 +693,7 @@ export default function Home() {
           </div>
 
           {/* AI / ML */}
-          <div className="border border-gray-200 rounded-2xl p-6 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
             <h3 className="text-xl font-semibold text-gray-900 mb-4">
               AI / Machine Learning
             </h3>
@@ -699,7 +722,7 @@ export default function Home() {
           </div>
 
           {/* Tools */}
-          <div className="border border-gray-200 rounded-2xl p-6 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
             <h3 className="text-xl font-semibold text-gray-900 mb-4">
               Tools & Platforms
             </h3>
@@ -711,9 +734,25 @@ export default function Home() {
                 "Prisma",
                 "Vercel",
                 "XAMPP",
-                "Arduino IDE",
-                "emu8086",
               ].map((skill) => (
+                <span
+                  key={skill}
+                  className="px-3 py-1.5 text-sm bg-white border border-gray-200 rounded-full text-gray-700"
+                >
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* Embedded */}
+          <div className="border border-gray-200 rounded-2xl p-6 bg-white">
+            <h3 className="text-xl font-semibold text-gray-900 mb-4">
+              Embedded & Low-Level
+            </h3>
+
+            <div className="flex flex-wrap gap-2">
+              {["Arduino IDE", "ESP32", "emu8086"].map((skill) => (
                 <span
                   key={skill}
                   className="px-3 py-1.5 text-sm bg-white border border-gray-200 rounded-full text-gray-700"
@@ -730,7 +769,7 @@ export default function Home() {
 
 
     {/* Certifications */}
-    <section id="certifications" className="py-24 px-6 bg-gray-50">
+    <section id="certifications" className="py-24 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <p className="text-blue-600 font-medium mb-2">
@@ -785,6 +824,7 @@ export default function Home() {
               Web Development
             </h3>
 
+            {/* TODO: add the course date */}
             <p className="text-gray-600 mb-4">
               Short Course
             </p>
@@ -802,7 +842,7 @@ export default function Home() {
 
 
     {/* Education */}
-    <section id="education" className="py-24 px-6 bg-white">
+    <section id="education" className="py-24 px-6 bg-gray-50">
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <p className="text-blue-600 font-medium mb-2">
@@ -817,7 +857,7 @@ export default function Home() {
         </div>
 
         <div className="space-y-6">
-          <div className="border border-gray-200 rounded-2xl p-7 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-7 bg-white">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900">
@@ -827,21 +867,25 @@ export default function Home() {
                   BRAC University
                 </p>
                 <p className="text-sm text-gray-500 mt-2">
-                  CGPA: 3.82
+                  CGPA: 3.82/4.00 · Merit-based scholarship
                 </p>
               </div>
+
+              <p className="text-sm text-gray-500">
+                2022 – 2026
+              </p>
 
             </div>
           </div>
 
-          <div className="border border-gray-200 rounded-2xl p-7 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-7 bg-white">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900">
                   Higher Secondary Certificate (HSC)
                 </h3>
                 <p className="text-gray-600 mt-1">
-                  Murari Chand College
+                  Murari Chand College, Sylhet
                 </p>
                 <p className="text-sm text-gray-500 mt-2">
                   GPA: 5.00
@@ -854,7 +898,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="border border-gray-200 rounded-2xl p-7 bg-gray-50">
+          <div className="border border-gray-200 rounded-2xl p-7 bg-white">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
               <div>
                 <h3 className="text-2xl font-bold text-gray-900">
@@ -879,7 +923,7 @@ export default function Home() {
 
 
     {/* Contact */}
-    <section id="contact" className="py-24 px-6 bg-gray-50">
+    <section id="contact" className="py-24 px-6 bg-white">
       <div className="max-w-5xl mx-auto text-center">
         <p className="text-blue-600 font-medium mb-2">
           Let&apos;s Connect
@@ -890,9 +934,8 @@ export default function Home() {
         </h2>
 
         <p className="text-gray-600 text-lg leading-8 max-w-2xl mx-auto mb-10">
-        I'm currently looking for junior or entry-level web developer
-        opportunities. If you're hiring or would like to talk about a project,
-        I'd love to hear from you.
+        I&apos;m open to software engineering opportunities. If you&apos;re hiring
+        or would like to talk about a project, I&apos;d love to hear from you.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 mb-10">
@@ -907,7 +950,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/s-m-hasnat-fardin-674665286/"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-white transition"
+            className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-100 transition"
           >
             LinkedIn
           </a>
@@ -916,7 +959,7 @@ export default function Home() {
             href="https://github.com/Fardin808"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-white transition"
+            className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-100 transition"
           >
             GitHub
           </a>

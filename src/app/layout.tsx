@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "S.M.Hasnat Fardin | Portfolio",
-  description: "Full-Stack Developer and AI/ML Enthusiast",
+  title: "S. M. Hasnat Fardin | Software Developer",
+  description:
+    "Software developer building full-stack web applications with MERN and Next.js. Software Support Engineer Intern at Progeny Tech.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
